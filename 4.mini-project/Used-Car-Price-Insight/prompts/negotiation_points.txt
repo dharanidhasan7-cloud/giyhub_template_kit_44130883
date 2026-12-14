@@ -1,0 +1,17 @@
+
+Generate exactly 3 negotiation points.
+
+Selected Car:
+{car_details}
+
+Comparable Cars:
+{comparable_details}
+
+Generate exactly three numbered suggestions.
+
+1. Compare asking price with median price.
+2. Consider vehicle age and kilometres driven.
+3. Suggest a reasonable negotiation strategy.
+
+Do not invent defects or market prices.
+Use simple professional language.

@@ -1,0 +1,25 @@
+
+Generate a pre-purchase checklist for this used car.
+
+Car Brand: {brand}
+Car Model: {model}
+Manufacturing Year: {year}
+Vehicle Age: {vehicle_age} years
+Fuel Type: {fuel}
+
+Create a checklist tailored to this vehicle.
+
+Include:
+1. Engine and mechanical checks.
+2. Fuel-specific checks.
+3. Age-related maintenance checks.
+4. Tyres, brakes and suspension.
+5. Documents and service history.
+
+Give 8 to 10 practical checklist points.
+
+Use simple language and bullet points.
+
+IMPORTANT:
+Do not claim that the vehicle has any defects.
+These are inspection recommendations only.
